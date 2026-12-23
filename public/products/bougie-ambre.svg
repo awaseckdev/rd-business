@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="45" y1="10" x2="662" y2="820" gradientUnits="userSpaceOnUse"><stop stop-color="#E9DED0"/><stop offset="1" stop-color="#C9B7A2"/></linearGradient>
+    <linearGradient id="glass" x1="250" y1="300" x2="465" y2="710" gradientUnits="userSpaceOnUse"><stop stop-color="#D39157" stop-opacity=".85"/><stop offset="1" stop-color="#8F522D" stop-opacity=".94"/></linearGradient>
+    <linearGradient id="wax" x1="280" y1="310" x2="450" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF1D1"/><stop offset="1" stop-color="#E8D4AE"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v840H0z"/>
+  <circle cx="159" cy="177" r="103" fill="#F9F1E7" fill-opacity=".52"/>
+  <path d="M0 691c180-54 420 23 720-42v191H0V691Z" fill="#B49F89" fill-opacity=".52"/>
+  <ellipse cx="360" cy="691" rx="157" ry="25" fill="#49382B" fill-opacity=".16"/>
+  <path d="M356 218c-22-25-18-51 8-73 17 31 16 53-8 73Z" fill="#D9A856"/>
+  <path d="M360 215v115" stroke="#60412D" stroke-width="9" stroke-linecap="round"/>
+  <path d="M245 321c0-17 14-31 31-31h168c17 0 31 14 31 31v321c0 25-20 45-45 45H290c-25 0-45-20-45-45V321Z" fill="url(#glass)" stroke="#F5E5D2" stroke-opacity=".86" stroke-width="8"/>
+  <path d="M260 332c0-13 11-24 24-24h152c13 0 24 11 24 24v24H260v-24Z" fill="url(#wax)"/>
+  <path d="M276 394v217" stroke="#FFF5E8" stroke-opacity=".62" stroke-width="15" stroke-linecap="round"/>
+  <path d="M292 473h136v92H292z" fill="#F2E6D5" fill-opacity=".88"/>
+  <path d="M311 496h98" stroke="#9E6743" stroke-width="4" stroke-linecap="round"/>
+  <path d="M330 518h60" stroke="#9E6743" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="360" cy="540" r="7" fill="#B27B4F"/>
+</svg>

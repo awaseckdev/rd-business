@@ -1,0 +1,85 @@
+:root {
+  color-scheme: light;
+  --color-background: #f6f1e9;
+  --color-foreground: #27231f;
+  --color-accent: #9a6348;
+  --color-accent-dark: #70432f;
+  --color-surface: #fffdf9;
+  --color-muted: #81776c;
+  --color-line: #e8dfd3;
+  --color-collection-glow: rgb(207 175 143 / 18%);
+  --color-collection-highlight: rgb(207 175 143 / 0%);
+  --color-image-surface: #e9dfd2;
+  --color-badge-border: rgb(255 253 249 / 55%);
+  --color-badge-surface: rgb(255 253 249 / 76%);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-card: 0 1.25rem 3rem rgb(61 43 29 / 8%);
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}
+
+.welcome {
+  display: grid;
+  min-height: 100svh;
+  align-content: center;
+  justify-items: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.welcome__eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.welcome h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 12vw, 5rem);
+  letter-spacing: -0.06em;
+}
+
+.welcome__message {
+  margin: 1rem 0 0;
+  color: var(--color-accent);
+}
+
+.welcome__link {
+  margin-top: var(--space-6);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-pill);
+  background: var(--color-foreground);
+  color: var(--color-surface);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 180ms ease;
+}
+
+.welcome__link:hover {
+  background: var(--color-accent-dark);
+}
